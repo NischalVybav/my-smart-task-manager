@@ -1,0 +1,21 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Local database (created automatically)
+data/*.sqlite3*
+
+# Operating system and editor files
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/
+.idea/
